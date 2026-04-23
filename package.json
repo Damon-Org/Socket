@@ -12,6 +12,6 @@
   "license": "MIT",
   "dependencies": {
     "ioredis": "^4.27.1",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   }
 }
